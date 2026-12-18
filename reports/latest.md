@@ -1,4 +1,4 @@
-# Amazon Niche Opportunities — 2026-12-17
+# Amazon Niche Opportunities — 2026-12-18
 
 Discovered with [amazon-niche-finder](https://github.com/pangolinfoapi/amazon-niche-finder) using the [Pangolinfo Niche Data API](https://www.pangolinfo.com/amazon-niche-data-api/).
 
